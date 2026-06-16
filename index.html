@@ -17,14 +17,14 @@
             --text-light: #f0f0f0;  
             
             /* Identidade Visual Ativa */
-            --accent: #3a4f65;      /* Azul Petróleo - Confiança e Profissionalismo */
+            --accent: #3a4f65;     /* Azul Petróleo - Confiança e Profissionalismo */
             --accent-light: #afeae9; /* Ciano Claro - Fundo suave para ícones */
-            --vibrant: #8ed3d9;      /* Azul Turquesa Claro - Pontos de luz */
+            --vibrant: #8ed3d9;     /* Azul Turquesa Claro - Pontos de luz */
             --vibrant-gradient: linear-gradient(135deg, #7b8c9c 0%, #3a4f65 100%); /* Ardósia para Petróleo */
             
             /* Cores dos Cards (Bento Grid) */
             --card-adolescente: #e3e3e0; /* Off-White / Cinza Gelo */
-            --card-adulto: #d2d1cc;      /* Greige */
+            --card-adulto: #d2d1cc;     /* Greige */
             --card-idoso: #afeae9;       /* Ciano Claro */
 
             --border-color: #d2d1cc;     /* Greige para bordas */
@@ -208,6 +208,25 @@
             .timeline-step { flex-direction: column; text-align: center; gap: 10px; }
             .approach-grid { grid-template-columns: 1fr; gap: 28px; }
             .location-card { padding: 30px 20px; }
+        }
+
+        /* --- AJUSTES DE RESPONSIVIDADE (MOBILE) --- */
+        @media (max-width: 768px) {
+            h1, h2, h3, p, div, span, li {
+                word-wrap: break-word !important;
+                overflow-wrap: break-word !important;
+                max-width: 100% !important;
+            }
+            .container {
+                padding-left: 20px !important;
+                padding-right: 20px !important;
+            }
+            .grid-2, .grid-3 {
+                gap: 30px !important;
+            }
+            .hero-content h1 {
+                font-size: 2.1rem !important;
+            }
         }
     </style>
 </head>
